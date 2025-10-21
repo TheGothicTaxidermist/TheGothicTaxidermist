@@ -1,0 +1,1 @@
+console.log('TheGothicTaxidermist React site placeholder loaded.');
